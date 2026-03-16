@@ -6,7 +6,7 @@ import heroImg from './assets/hero.png'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(false)
+  const [showForm, setShowForm] = useState(false)
    const handleSubmit = (value) => {
     setTimeout(() => {
       alert("Submitted value: " + value);
